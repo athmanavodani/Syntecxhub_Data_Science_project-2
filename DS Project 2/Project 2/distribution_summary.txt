@@ -1,0 +1,4 @@
+
+The histogram and KDE plots indicate that sales are approximately normally distributed,with Region B showing a higher mean and greater variability than Region A. 
+The KDE comparison confirms a rightward shift for Region B, indicating higher sales overall.
+The boxplot highlights a wider spread and more outliers in Region B, suggesting higher dispersion and positive skewness compared to Region A.

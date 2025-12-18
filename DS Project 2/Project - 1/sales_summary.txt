@@ -1,0 +1,5 @@
+
+Sales Summary:
+Total Sales: 9167.33
+Highest Category: Electronics
+Best Month: 2024-01

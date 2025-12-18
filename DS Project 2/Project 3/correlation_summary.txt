@@ -1,0 +1,5 @@
+
+Correlation Summary:
+The heatmap shows strong positive correlations between sales and profit,and between marketing spend and number of customers.
+These relationships suggest that higher sales directly increase profit, while increasedmarketing spend drives customer acquisition. 
+No strong negativecorrelations were observed among the numeric features.
